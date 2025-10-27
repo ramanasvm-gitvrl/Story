@@ -1,0 +1,8 @@
+streamlit
+openai>=1.0.0
+gtts
+requests
+pillow
+moviepy==1.0.3
+imageio[ffmpeg]
+dotenv

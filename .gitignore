@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated media
+*.mp3
+*.mp4
+*.jpg
+*.jpeg
+*.png
+
+# Streamlit and temp
+.streamlit/
+temp/
+generated/
